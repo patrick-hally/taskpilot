@@ -1,0 +1,34 @@
+# --- Python ---
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.coverage
+htmlcov/
+.pytest_cache/
+
+# --- Node/Frontend ---
+node_modules/
+dist/
+build/
+.vite/
+*.log
+
+# --- Editors/OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Env/Secrets (examples are fine, real files ignored) ---
+.env
+.env.*
+infra/.env
+
+# --- Tooling ---
+.sonar/
+.trivy/
+
